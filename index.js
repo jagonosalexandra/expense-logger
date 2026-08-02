@@ -17,6 +17,9 @@ function addExpense() {
     expenses.push(newExpense)
 
     renderExpenses()
+    category.value = ''
+    amount.value = ''
+    description.value = ''
 }
 
 function renderExpenses() {
