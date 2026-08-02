@@ -36,5 +36,14 @@ function renderExpenses() {
             li.innerText = `${expense.description} (${expense.category}) = PHP ${expense.amount.toFixed(2)}`
             ul.appendChild(li)
         })
+
+        const p = document.createElement('p')
+        p.id = 'displayTotal'
+        const total = expenses.reduce(
+            (total, expense) => total + expense.amount,
+            0
+        )
+        p.innerText = `Total: PHP ${total.toFixed(2)}`
+        displayExpenses.appendChild(p)
     }
 }
