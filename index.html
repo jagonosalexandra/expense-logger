@@ -21,7 +21,7 @@
                     <option value="personal care">Personal Care</option>
                     <option value="heath care">Health Care</option>
                     <option value="entertainment">Entertainment</option>
-                    <option value="debt payments">Deb Payments</option>
+                    <option value="debt payments">Debt Payments</option>
                     <option value="savings & investment">
                         Savings & Investment
                     </option>
@@ -44,6 +44,29 @@
             </label>
 
             <button onclick="addExpense()">Add expense</button>
+        </div>
+
+        <div>
+            <label>
+                Show
+                <select id="filterExpenses" onchange="renderExpenses()">
+                    <option value="all">All</option>
+                    <option value="living expenses">Living expenses</option>
+                    <option value="food">Food</option>
+                    <option value="transportation">Transportation</option>
+                    <option value="personal care">Personal Care</option>
+                    <option value="heath care">Health Care</option>
+                    <option value="entertainment">Entertainment</option>
+                    <option value="debt payments">Debt Payments</option>
+                    <option value="savings & investment">
+                        Savings & Investment
+                    </option>
+                    <option value="miscellaneous">
+                        Miscellaneous Expenses
+                    </option>
+                </select>
+                expenses
+            </label>
         </div>
 
         <div id="displayExpenses" class="display-expense-container"></div>
