@@ -13,11 +13,22 @@
         <div class="expense-form-container">
             <label>
                 Enter category
-                <input
-                    id="category"
-                    type="text"
-                    placeholder="e.g. Housing & Utility"
-                />
+                <select id="category">
+                    <option value="">Select category</option>
+                    <option value="living expenses">Living expenses</option>
+                    <option value="food">Food</option>
+                    <option value="transportation">Transportation</option>
+                    <option value="personal care">Personal Care</option>
+                    <option value="heath care">Health Care</option>
+                    <option value="entertainment">Entertainment</option>
+                    <option value="debt payments">Deb Payments</option>
+                    <option value="savings & investment">
+                        Savings & Investment
+                    </option>
+                    <option value="miscellaneous">
+                        Miscellaneous Expenses
+                    </option>
+                </select>
             </label>
             <label>
                 Enter amount (PHP)
