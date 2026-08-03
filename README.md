@@ -1,6 +1,6 @@
 # Expense Logger
 
-This expense logger is built using HTML and Vanilla JS. Users can og expenses under pre-defined categories, view them in a running list, filter by category, and see runing totals.
+This expense logger is built using HTML and Vanilla JS. Users can log expenses under pre-defined categories, view them in a running list, filter by category, and see running totals.
 
 ## Features
 
