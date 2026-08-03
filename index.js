@@ -9,6 +9,16 @@ const expenses = []
 renderExpenses()
 
 function addExpense() {
+    if (
+        !category.value ||
+        !amount.value ||
+        amount.value <= 0 ||
+        !description.value
+    ) {
+        alert('Please fill in all fields with valid inputs.')
+        return
+    }
+
     const newExpense = {
         category: category.value,
         amount: parseFloat(amount.value),
