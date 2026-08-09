@@ -8,10 +8,11 @@ This expense logger is built using HTML and Vanilla JS. Users can log expenses u
 - **Input Validation** - Required fields and a positive numeric amount are enforced before an expense can be added
 - **Filter Expenses** - View all logged expenses, or narrow the list to a single category via a dropdown filter
 - **Running Total** - Displays the total of all logged expenses, or the total for the currently filtered category
+- **Type-Safe DOM Access** - a reusable generic helper (`getElement<T>`) verifies each DOM element exists and is the correct type at runtime, throwing an error immediately if an element is missing
 
 ## Tech / Tools
 
-- HTML + Vanilla JavaScript
+- HTML + TypeScript
 - Prettier + ESLint
 
 ## Setup
@@ -20,8 +21,8 @@ This expense logger is built using HTML and Vanilla JS. Users can log expenses u
 git clone git@github.com:jagonosalexandra/expense-logger.git
 cd expense-logger
 npm install
+npm run build
 ```
 
 ## Usage
-
 Open `index.html` directly in a browser, or serve it locally (e.g. via the VS Code Live Server extension)
