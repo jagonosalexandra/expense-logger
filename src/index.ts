@@ -1,10 +1,16 @@
-const addButton = document.getElementById('addButton') as HTMLButtonElement
-const displayExpenses = document.getElementById(
-    'displayExpenses'
-) as HTMLDivElement
-const filterExpenses = document.getElementById(
-    'filterExpenses'
-) as HTMLSelectElement
+const addButton = getElement('addButton', HTMLButtonElement)
+const displayExpenses = getElement('displayExpenses', HTMLDivElement)
+const filterExpenses = getElement('filterExpenses', HTMLSelectElement)
+
+function getElement<T extends HTMLElement>(id: string, type: new () => T): T {
+    const el = document.getElementById(id)
+    if (!(el instanceof type)) {
+        throw new Error(
+            `Element with '${id}' not found or is not a ${type.name}`
+        )
+    }
+    return el
+}
 
 interface Expense {
     category: string
@@ -17,11 +23,9 @@ const expenses: Expense[] = []
 renderExpenses()
 
 addButton.onclick = () => {
-    const category = document.getElementById('category') as HTMLInputElement
-    const amount = document.getElementById('amount') as HTMLInputElement
-    const description = document.getElementById(
-        'description'
-    ) as HTMLInputElement
+    const category = getElement('category', HTMLSelectElement)
+    const amount = getElement('amount', HTMLInputElement)
+    const description = getElement('description', HTMLInputElement)
 
     if (
         !category.value ||
